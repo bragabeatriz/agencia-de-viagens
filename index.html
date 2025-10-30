@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agência de Viagens LuxoTour</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo"><h1>LuxoTour</h1></div>
+      <div>
+        <a href="#destinos">Destinos</a>
+        <a href="#pacotes">Pacotes</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Explore o Mundo com LuxoTour</h1>
+      <p>Descubra destinos incríveis e pacotes exclusivos para você.</p>
+      <button onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})">Reserve Agora</button>
+    </div>
+  </section>
+
+  <section id="destinos">
+    <h2>Destinos Populares</h2>
+    <div class="destinos">
+      <div class="card">
+        <img src="images/maldivas.jpg" alt="Maldivas">
+        <div class="card-content">
+          <h3>Maldivas</h3>
+          <p>Praias paradisíacas com águas cristalinas e resorts luxuosos.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="images/paris.jpg" alt="Paris">
+        <div class="card-content">
+          <h3>Paris</h3>
+          <p>A cidade do amor e da moda, com experiências culturais únicas.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="images/grecia.jpeg" alt="Japão">
+        <div class="card-content">
+          <h3>Grécia</h3>
+          <p>Encante-se com o azul do Mediterrâneo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pacotes">
+    <h2>Pacotes Exclusivos</h2>
+    <div class="pacotes">
+      <div class="card">
+        <img src="images/maldivas.jpg" alt="Pacote Maldivas">
+        <div class="card-content">
+          <h3>Maldivas 7 Dias</h3>
+          <p>Inclui hospedagem 5 estrelas, passeios e traslados.</p>
+          <span>R$ 12.000</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="images/paris.jpg" alt="Pacote Paris">
+        <div class="card-content">
+          <h3>Paris 5 Dias</h3>
+          <p>Hospedagem central, ingressos para museus e city tour.</p>
+          <span>R$ 8.500</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="images/grecia.jpeg" alt="Pacote Japão">
+        <div class="card-content">
+          <h3>Grécia 10 Dias</h3>
+          <p>Hospedagem central, passeios e translados.</p>
+          <span>R$ 15.000</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <form>
+      <h3>Reserve Sua Viagem</h3>
+      <input type="text" placeholder="Nome Completo" required>
+      <input type="email" placeholder="Email" required>
+      <input type="tel" placeholder="Telefone" required>
+      <select required>
+        <option value="">Escolha o Pacote</option>
+        <option>Maldivas 7 Dias</option>
+        <option>Paris 5 Dias</option>
+        <option>Japão 10 Dias</option>
+      </select>
+      <textarea placeholder="Mensagem" rows="4" required></textarea>
+      <button type="submit">Enviar Reserva</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 LuxoTour Agência de Viagens. Todos os direitos reservados.</p>
+    <p>
+      <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+    </p>
+  </footer>
+
+</body>
+</html>
